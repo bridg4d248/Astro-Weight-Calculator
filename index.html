@@ -4,12 +4,25 @@
 <head>
   <meta charset="utf-8">
   <title>Astro Weight Calculator</title>
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-  <!-- Write your markup here  -->
+  <div id="container">
+    <h1 id="Astro-Weight-Calculator">Astro Weight Calculator</h1>
+    <div id="user-weight-container">
+      <input id="user-weight" type="text" placeholder="Weight (lbs)"/>
+    </div>
+    <div id="planet-container">
+      <select id="planets"></select>
+    </div>
+      <button id="calculate-button">Calculate</button>
+    
+   <p id="output"></p>
+  </div>
 
-  <script src="main.js" charset="utf-8"></script>
+  <script src="main.js"></script>
+
 </body>
 
 </html>
